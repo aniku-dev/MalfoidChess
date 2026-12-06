@@ -7,8 +7,8 @@ public enum OpeningBook {
         // The Double Quiet Setup
         ["d2d3", "d7d6", "c2c3", "e7e5", "g1f3", "g8f6", "e2e4", "b8d7"],
 
-        // The Caro-Kann Defense
-        ["e2e4", "c7c6", "d2d3", "d7d5", "g1f3", "g8f6", "b1d2", "c8g4"],
+        // The Sicilian Defense
+        ["e2e4", "c7c5", "d2d3", "b8c6", "g1f3", "g8f6", "b1d2", "d7d5"],
     ]
 
     public static func move(for history: [String], on board: Board) -> Move? {

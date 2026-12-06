@@ -39,7 +39,7 @@ final class UCIEngine {
             switch command {
             case "uci":
                 sendProtocolLine("id name MalfoidChess")
-                sendProtocolLine("id author MalfoidChess contributors")
+                sendProtocolLine("id author aniku-dev, MalfoidChess contributors")
                 sendProtocolLine("option name Personality type check default true")
                 sendProtocolLine("option name Commentary type check default false")
                 sendProtocolLine("option name Composed Probability type spin default 40 min 0 max 100")
